@@ -6,5 +6,5 @@ sitemap: false
 permalink: /teaching
 ---
 
-Fall 2025, Spring 2026 BIOL59500IB Introduction to Biostatistics 
+Spring 2026 BIOL59500IB/STAT59800 [Introduction to Biostatistics](https://github.com/eldronzhou/Intro-Bio-Stat) 
 
