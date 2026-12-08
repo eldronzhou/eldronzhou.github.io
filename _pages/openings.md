@@ -21,7 +21,8 @@ We don't have opening now.
 
 # Undergraduate and Master Students
 
-If you are interested in computational biology, you are always welcome to our group. Dr. Zhou has mentored over 10 undergraduate and master students in the past, many of them are currently enrolled or admitted to the graduate program in US. Feel free to contact us if you want to know what research looks like.
+If you are interested in computational biology, you are always welcome to our group. Dr. Zhou has mentored over 10 undergraduate and master students in the past, many of them are currently enrolled or admitted to the graduate program in US.
+Motived undergraduates are encouraged to contact Dr. Zhou during their second or third year. It is OK if you don't have computation/biology background but are willing to learn.
 
 <!--
 If you are interested in the following positions, please [email your
